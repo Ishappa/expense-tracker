@@ -7,15 +7,16 @@ import { CategoryPieChart, MonthlyBarChart } from "@/components/Charts";
 import BudgetSummary from "@/components/BudgetSummary";
 import ExpenseForm from "@/components/ExpenseForm";
 import ExpenseList from "@/components/ExpenseList";
+import ExportModal from "@/components/ExportModal";
 import { Expense } from "@/lib/types";
 import { Plus, Download } from "lucide-react";
-import { exportToCSV } from "@/lib/utils";
 
 export default function DashboardPage() {
   const { expenses, loading, addExpense, updateExpense, deleteExpense } =
     useExpenses();
   const [formOpen, setFormOpen] = useState(false);
   const [editing, setEditing] = useState<Expense | null>(null);
+  const [exportOpen, setExportOpen] = useState(false);
 
   const recent = expenses.slice(0, 5);
 
@@ -40,11 +41,11 @@ export default function DashboardPage() {
         </div>
         <div className="flex items-center gap-2">
           <button
-            onClick={() => exportToCSV(expenses)}
+            onClick={() => setExportOpen(true)}
             className="btn-secondary"
             disabled={expenses.length === 0}
           >
-            <Download className="w-4 h-4" /> Export CSV
+            <Download className="w-4 h-4" /> Export Data
           </button>
           <button
             onClick={() => {
@@ -100,6 +101,12 @@ export default function DashboardPage() {
           if (editing) updateExpense(editing.id, data);
           else addExpense(data);
         }}
+      />
+
+      <ExportModal
+        open={exportOpen}
+        onClose={() => setExportOpen(false)}
+        expenses={expenses}
       />
     </div>
   );
