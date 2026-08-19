@@ -6,7 +6,12 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "perf:pre": "perflens capture --label pre",
+    "perf:post": "perflens capture --label post",
+    "perf:check": "perflens compare",
+    "perf:report": "perflens report",
+    "perf:ai": "perflens report --ai"
   },
   "dependencies": {
     "next": "14.2.5",

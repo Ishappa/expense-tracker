@@ -1,0 +1,309 @@
+{
+  "id": "4c59369f-0a33-4a40-b6c0-770eb35a3c0e",
+  "createdAt": "2026-07-29T04:18:00.562Z",
+  "platform": "web",
+  "preSnapshot": {
+    "id": "81eee330-e563-455b-b805-c1346ce6ef8a",
+    "label": "pre",
+    "platform": "web",
+    "timestamp": "2026-07-29T04:09:54.849Z",
+    "gitCommit": "e0ea925",
+    "gitBranch": "feature-data-export-v2",
+    "pageMetrics": {
+      "/home": {
+        "lcp": 0,
+        "cls": 0,
+        "fid": 0,
+        "tti": 0,
+        "fcp": 0,
+        "tbt": 0,
+        "bundleSize": 0,
+        "score": 0
+      },
+      "/product/1": {
+        "lcp": 0,
+        "cls": 0,
+        "fid": 0,
+        "tti": 0,
+        "fcp": 0,
+        "tbt": 0,
+        "bundleSize": 0,
+        "score": 0
+      },
+      "/checkout": {
+        "lcp": 0,
+        "cls": 0,
+        "fid": 0,
+        "tti": 0,
+        "fcp": 0,
+        "tbt": 0,
+        "bundleSize": 0,
+        "score": 0
+      }
+    }
+  },
+  "postSnapshot": {
+    "id": "08bad921-36a8-46a3-9b93-f3c4a3b1b43d",
+    "label": "post",
+    "platform": "web",
+    "timestamp": "2026-07-29T04:09:32.382Z",
+    "gitCommit": "e0ea925",
+    "gitBranch": "feature-data-export-v2",
+    "pageMetrics": {
+      "/home": {
+        "lcp": 0,
+        "cls": 0,
+        "fid": 0,
+        "tti": 0,
+        "fcp": 0,
+        "tbt": 0,
+        "bundleSize": 0,
+        "score": 0
+      },
+      "/product/1": {
+        "lcp": 0,
+        "cls": 0,
+        "fid": 0,
+        "tti": 0,
+        "fcp": 0,
+        "tbt": 0,
+        "bundleSize": 0,
+        "score": 0
+      },
+      "/checkout": {
+        "lcp": 0,
+        "cls": 0,
+        "fid": 0,
+        "tti": 0,
+        "fcp": 0,
+        "tbt": 0,
+        "bundleSize": 0,
+        "score": 0
+      }
+    }
+  },
+  "pageDiffs": [
+    {
+      "page": "/home",
+      "platform": "web",
+      "os": "web",
+      "scoreBefore": 0,
+      "scoreAfter": 0,
+      "scoreDelta": 0,
+      "hasRegression": false,
+      "metrics": [
+        {
+          "metric": "lcp",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "cls",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "fid",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "tti",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "fcp",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "bundleSize",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        }
+      ]
+    },
+    {
+      "page": "/product/1",
+      "platform": "web",
+      "os": "web",
+      "scoreBefore": 0,
+      "scoreAfter": 0,
+      "scoreDelta": 0,
+      "hasRegression": false,
+      "metrics": [
+        {
+          "metric": "lcp",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "cls",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "fid",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "tti",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "fcp",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "bundleSize",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        }
+      ]
+    },
+    {
+      "page": "/checkout",
+      "platform": "web",
+      "os": "web",
+      "scoreBefore": 0,
+      "scoreAfter": 0,
+      "scoreDelta": 0,
+      "hasRegression": false,
+      "metrics": [
+        {
+          "metric": "lcp",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "cls",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "fid",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "tti",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "fcp",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        },
+        {
+          "metric": "bundleSize",
+          "pre": 0,
+          "post": 0,
+          "delta": 0,
+          "deltaPercent": 0,
+          "regressed": false,
+          "severity": "ok"
+        }
+      ]
+    }
+  ],
+  "changedFiles": [
+    {
+      "path": "app/page.tsx",
+      "additions": 10,
+      "deletions": 3,
+      "affectedPages": [],
+      "diff": "diff --git a/app/page.tsx b/app/page.tsx\nindex d4c45d9..7181e6d 100644\n--- a/app/page.tsx\n+++ b/app/page.tsx\n@@ -7,15 +7,16 @@ import { CategoryPieChart, MonthlyBarChart } from \"@/components/Charts\";\n import BudgetSummary from \"@/components/BudgetSummary\";\n import ExpenseForm from \"@/components/ExpenseForm\";\n import ExpenseList from \"@/components/ExpenseList\";\n+import ExportModal from \"@/components/ExportModal\";\n import { Expense } from \"@/lib/types\";\n import { Plus, Download } from \"lucide-react\";\n-import { exportToCSV } from \"@/lib/utils\";\n \n export default function DashboardPage() {\n   const { expenses, loading, addExpense, updateExpense, deleteExpense } =\n     useExpenses();\n   const [formOpen, setFormOpen] = useState(false);\n   const [editing, setEditing] = useState<Expense | null>(null);\n+  const [exportOpen, setExportOpen] = useState(false);\n \n   const recent = expenses.slice(0, 5);\n \n@@ -40,11 +41,11 @@ export default function DashboardPage() {\n         </div>\n         <div className=\"flex items-center gap-2\">\n           <button\n-            onClick={() => exportToCSV(expenses)}\n+            onClick={() => setExportOpen(true)}\n             className=\"btn-secondary\"\n             disabled={expenses.length === 0}\n           >\n-            <Download className=\"w-4 h-4\" /> Export CSV\n+            <Download className=\"w-4 h-4\" /> Export Data\n           </button>\n           <button\n             onClick={() => {\n@@ -101,6 +102,12 @@ export default function DashboardPage() {\n           else addExpense(data);\n         }}\n       />\n+\n+      <ExportModal\n+        open={exportOpen}\n+        onClose={() => setExportOpen(false)}\n+        expenses={expenses}\n+      />\n     </div>\n   );\n }\n"
+    },
+    {
+      "path": "components/ExportModal.tsx",
+      "additions": 441,
+      "deletions": 0,
+      "affectedPages": [],
+      "diff": "diff --git a/components/ExportModal.tsx b/components/ExportModal.tsx\nnew file mode 100644\nindex 0000000..3b57f4d\n--- /dev/null\n+++ b/components/ExportModal.tsx\n@@ -0,0 +1,441 @@\n+\"use client\";\n+\n+import { useEffect, useMemo, useState } from \"react\";\n+import {\n+  X,\n+  Download,\n+  FileText,\n+  FileJson,\n+  FileSpreadsheet,\n+  Calendar,\n+  Tag,\n+  Eye,\n+  Loader2,\n+  CheckCircle2,\n+  ChevronDown,\n+  ChevronUp,\n+} from \"lucide-react\";\n+import { Expense, CATEGORIES, CATEGORY_BG, Category } from \"@/lib/types\";\n+import {\n+  ExportFilters,\n+  ExportFormat,\n+  applyFilters,\n+  runExport,\n+  totalAmount,\n+} from \"@/lib/exportUtils\";\n+import { formatCurrency, formatDate, todayISO } from \"@/lib/utils\";\n+\n+interface Props {\n+  open: boolean;\n+  onClose: () => void;\n+  expenses: Expense[];\n+}\n+\n+const FORMAT_OPTIONS: {\n+  id: ExportFormat;\n+  label: string;\n+  ext: string;\n+  description: string;\n+  Icon: React.ElementType;\n+}[] = [\n+  {\n+    id: \"csv\",\n+    label: \"CSV\",\n+    ext: \".csv\",\n+    description: \"Spreadsheet-compatible\",\n+    Icon: FileSpreadsheet,\n+  },\n+  {\n+    id: \"json\",\n+    label: \"JSON\",\n+    ext: \".json\",\n+    description: \"Structured data\",\n+    Icon: FileJson,\n+  },\n+  {\n+    id: \"pdf\",\n+    label: \"PDF\",\n+    ext: \".pdf\",\n+    description: \"Print-ready report\",\n+    Icon: FileText,\n+  },\n+];\n+\n+const PREVIEW_LIMIT = 8;\n+\n+export default function ExportModal({ open, onClose, expenses }: Props) {\n+  // ── Filter state ────────────────────────────────────────────────────────────\n+  const [startDate, setStartDate] = useState(\"\");\n+  const [endDate, setEndDate] = useState(todayISO());\n+  const [selectedCategories, setSelectedCategories] = useState<Category[]>([]);\n+\n+  // ── Export options ──────────────────────────────────────────────────────────\n+  const [format, setFormat] = useState<ExportFormat>(\"csv\");\n+  const [filename, setFilename] = useState(\"\");\n+\n+  // ── UI state ────────────────────────────────────────────────────────────────\n+  const [previewExpanded, setPreviewExpanded] = useState(true);\n+  const [exporting, setExporting] = useState(false);\n+  const [done, setDone] = useState(false);\n+\n+  // Reset state when modal opens\n+  useEffect(() => {\n+    if (open) {\n+      setStartDate(\"\");\n+      setEndDate(todayISO());\n+      setSelectedCategories([]);\n+      setFormat(\"csv\");\n+      setFilename(`expenses-${todayISO()}`);\n+      setPreviewExpanded(true);\n+      setExporting(false);\n+      setDone(false);\n+    }\n+  }, [open]);\n+\n+  // ── Derived data ────────────────────────────────────────────────────────────\n+  const filters: ExportFilters = useMemo(\n+    () => ({ startDate, endDate, categories: selectedCategories }),\n+    [startDate, endDate, selectedCategories]\n+  );\n+\n+  const filtered = useMemo(\n+    () => applyFilters(expenses, filters),\n+    [expenses, filters]\n+  );\n+\n+  const previewRows = filtered.slice(0, PREVIEW_LIMIT);\n+  const hiddenCount = filtered.length - previewRows.length;\n+  const total = useMemo(() => totalAmount(filtered), [filtered]);\n+\n+  // ── Handlers ────────────────────────────────────────────────────────────────\n+  function toggleCategory(cat: Category) {\n+    setSelectedCategories((prev) =>\n+      prev.includes(cat) ? prev.filter((c) => c !== cat) : [...prev, cat]\n+    );\n+  }\n+\n+  function toggleAllCategories() {\n+    setSelectedCategories((prev) =>\n+      prev.length === CATEGORIES.length ? [] : [...CATEGORIES]\n+    );\n+  }\n+\n+  async function handleExport() {\n+    if (filtered.length === 0 || exporting) return;\n+    setExporting(true);\n+    try {\n+      await runExport(filtered, format, filename);\n+      setDone(true);\n+      setTimeout(() => {\n+        setDone(false);\n+        onClose();\n+      }, 1200);\n+    } finally {\n+      setExporting(false);\n+    }\n+  }\n+\n+  if (!open) return null;\n+\n+  const selectedExt = FORMAT_OPTIONS.find((f) => f.id === format)?.ext ?? \"\";\n+\n+  return (\n+    <div\n+      className=\"fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-sm\"\n+      onClick={onClose}\n+    >\n+      <div\n+        className=\"bg-white w-full sm:max-w-2xl sm:rounded-2xl rounded-t-2xl shadow-2xl flex flex-col max-h-[92vh] overflow-hidden\"\n+        onClick={(e) => e.stopPropagation()}\n+      >\n+        {/* ── Header ──────────────────────────────────────────────────────── */}\n+        <div className=\"flex items-center justify-between px-6 py-4 border-b border-slate-200 shrink-0\">\n+          <div>\n+            <h2 className=\"text-lg font-semibold text-slate-900\">Export Data</h2>\n+            <p className=\"text-xs text-slate-500 mt-0.5\">\n+              Configure filters and format, then download\n+            </p>\n+          </div>\n+          <button\n+            onClick={onClose}\n+            className=\"p-1.5 rounded-lg hover:bg-slate-100 transition-colors\"\n+            aria-label=\"Close\"\n+          >\n+            <X className=\"w-5 h-5 text-slate-500\" />\n+          </button>\n+        </div>\n+\n+        {/* ── Scrollable body ─────────────────────────────────────────────── */}\n+        <div className=\"overflow-y-auto flex-1 px-6 py-5 space-y-5\">\n+          {/* ── Section: Filters ───────────────────────────────────────────── */}\n+          <section>\n+            <h3 className=\"text-xs font-semibold text-slate-500 uppercase tracking-wider mb-3 flex items-center gap-1.5\">\n+              <Calendar className=\"w-3.5 h-3.5\" /> Date Range\n+            </h3>\n+            <div className=\"grid grid-cols-2 gap-3\">\n+              <div>\n+                <label className=\"label text-xs\">From</label>\n+                <input\n+                  type=\"date\"\n+                  className=\"input text-sm\"\n+                  value={startDate}\n+                  onChange={(e) => setStartDate(e.target.value)}\n+                  max={endDate || todayISO()}\n+                />\n+              </div>\n+              <div>\n+                <label className=\"label text-xs\">To</label>\n+                <input\n+                  type=\"date\"\n+                  className=\"input text-sm\"\n+                  value={endDate}\n+                  onChange={(e) => setEndDate(e.target.value)}\n+                  min={startDate}\n+                  max={todayISO()}\n+                />\n+              </div>\n+            </div>\n+          </section>\n+\n+          {/* ── Section: Category Filter ────────────────────────────────────── */}\n+          <section>\n+            <div className=\"flex items-center justify-between mb-3\">\n+              <h3 className=\"text-xs font-semibold text-slate-500 uppercase tracking-wider flex items-center gap-1.5\">\n+                <Tag className=\"w-3.5 h-3.5\" /> Categories\n+              </h3>\n+              <button\n+                onClick={toggleAllCategories}\n+                className=\"text-xs font-medium text-brand-600 hover:text-brand-700\"\n+              >\n+                {selectedCategories.length === CATEGORIES.length\n+                  ? \"Deselect all\"\n+                  : \"Select all\"}\n+              </button>\n+            </div>\n+            <div className=\"flex flex-wrap gap-2\">\n+              {CATEGORIES.map((cat) => {\n+                const active = selectedCategories.includes(cat);\n+                return (\n+                  <button\n+                    key={cat}\n+                    onClick={() => toggleCategory(cat)}\n+                    className={`px-3 py-1.5 rounded-full text-xs font-medium border transition-all ${\n+                      active\n+                        ? `${CATEGORY_BG[cat]} border-transparent ring-2 ring-offset-1 ring-current/30`\n+                        : \"bg-white border-slate-200 text-slate-600 hover:border-slate-300\"\n+                    }`}\n+                  >\n+                    {cat}\n+                    {active && \" ✓\"}\n+                  </button>\n+                );\n+              })}\n+            </div>\n+            {selectedCategories.length > 0 && (\n+              <p className=\"text-xs text-slate-400 mt-2\">\n+                {selectedCategories.length} of {CATEGORIES.length} categories\n+                selected\n+              </p>\n+            )}\n+          </section>\n+\n+          {/* ── Section: Format ─────────────────────────────────────────────── */}\n+          <section>\n+            <h3 className=\"text-xs font-semibold text-slate-500 uppercase tracking-wider mb-3\">\n+              Export Format\n+            </h3>\n+            <div className=\"grid grid-cols-3 gap-2\">\n+              {FORMAT_OPTIONS.map(({ id, label, ext, description, Icon }) => (\n+                <button\n+                  key={id}\n+                  onClick={() => setFormat(id)}\n+                  className={`flex flex-col items-center gap-1.5 p-3 rounded-xl border-2 transition-all text-center ${\n+                    format === id\n+                      ? \"border-brand-500 bg-brand-50 text-brand-700\"\n+                      : \"border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:bg-slate-50\"\n+                  }`}\n+                >\n+                  <Icon\n+                    className={`w-6 h-6 ${format === id ? \"text-brand-600\" : \"text-slate-400\"}`}\n+                  />\n+                  <span className=\"font-semibold text-sm\">{label}</span>\n+                  <span className=\"text-[11px] opacity-70\">{description}</span>\n+                </button>\n+              ))}\n+            </div>\n+          </section>\n+\n+          {/* ── Section: Filename ───────────────────────────────────────────── */}\n+          <section>\n+            <label className=\"label text-xs\">Custom Filename</label>\n+            <div className=\"flex items-center\">\n+              <input\n+                type=\"text\"\n+                className=\"input rounded-r-none text-sm\"\n+                value={filename}\n+                onChange={(e) => setFilename(e.target.value)}\n+                placeholder={`expenses-${todayISO()}`}\n+              />\n+              <span className=\"inline-flex items-center px-3 h-[42px] bg-slate-100 border border-l-0 border-slate-300 rounded-r-lg text-sm text-slate-500 font-mono shrink-0\">\n+                {selectedExt}\n+              </span>\n+            </div>\n+          </section>\n+\n+          {/* ── Section: Preview ────────────────────────────────────────────── */}\n+          <section>\n+            <button\n+              onClick={() => setPreviewExpanded((v) => !v)}\n+              className=\"flex items-center justify-between w-full mb-3 group\"\n+            >\n+              <h3 className=\"text-xs font-semibold text-slate-500 uppercase tracking-wider flex items-center gap-1.5 group-hover:text-slate-700 transition-colors\">\n+                <Eye className=\"w-3.5 h-3.5\" /> Preview\n+                {filtered.length > 0 && (\n+                  <span className=\"normal-case font-normal text-slate-400\">\n+                    — {filtered.length} record{filtered.length !== 1 ? \"s\" : \"\"}\n+                  </span>\n+                )}\n+              </h3>\n+              {previewExpanded ? (\n+                <ChevronUp className=\"w-4 h-4 text-slate-400\" />\n+              ) : (\n+                <ChevronDown className=\"w-4 h-4 text-slate-400\" />\n+              )}\n+            </button>\n+\n+            {previewExpanded && (\n+              <>\n+                {filtered.length === 0 ? (\n+                  <div className=\"text-center py-8 bg-slate-50 rounded-xl border border-slate-200\">\n+                    <p className=\"text-slate-400 text-sm\">\n+                      No records match the current filters.\n+                    </p>\n+                    <button\n+                      onClick={() => {\n+                        setStartDate(\"\");\n+                        setEndDate(todayISO());\n+                        setSelectedCategories([]);\n+                      }}\n+                      className=\"text-xs text-brand-600 hover:text-brand-700 font-medium mt-2\"\n+                    >\n+                      Clear filters\n+                    </button>\n+                  </div>\n+                ) : (\n+                  <div className=\"rounded-xl border border-slate-200 overflow-hidden\">\n+                    <table className=\"w-full text-sm\">\n+                      <thead>\n+                        <tr className=\"bg-slate-50 border-b border-slate-200\">\n+                          <th className=\"px-3 py-2.5 text-left text-xs font-semibold text-slate-500 uppercase tracking-wider\">\n+                            Date\n+                          </th>\n+                          <th className=\"px-3 py-2.5 text-left text-xs font-semibold text-slate-500 uppercase tracking-wider\">\n+                            Category\n+                          </th>\n+                          <th className=\"px-3 py-2.5 text-right text-xs font-semibold text-slate-500 uppercase tracking-wider\">\n+                            Amount\n+                          </th>\n+                          <th className=\"px-3 py-2.5 text-left text-xs font-semibold text-slate-500 uppercase tracking-wider hidden sm:table-cell\">\n+                            Description\n+                          </th>\n+                        </tr>\n+                      </thead>\n+                      <tbody>\n+                        {previewRows.map((e) => (\n+                          <tr\n+                            key={e.id}\n+                            className=\"border-b border-slate-100 last:border-b-0 hover:bg-slate-50/50\"\n+                          >\n+                            <td className=\"px-3 py-2.5 text-slate-600 whitespace-nowrap text-xs\">\n+                              {formatDate(e.date)}\n+                            </td>\n+                            <td className=\"px-3 py-2.5\">\n+                              <span\n+                                className={`inline-block px-2 py-0.5 rounded-full text-xs font-medium ${CATEGORY_BG[e.category]}`}\n+                              >\n+                                {e.category}\n+                              </span>\n+                            </td>\n+                            <td className=\"px-3 py-2.5 text-right font-medium text-slate-800 whitespace-nowrap text-xs\">\n+                              {formatCurrency(e.amount)}\n+                            </td>\n+                            <td className=\"px-3 py-2.5 text-slate-500 max-w-[160px] truncate hidden sm:table-cell text-xs\">\n+                              {e.description}\n+                            </td>\n+                          </tr>\n+                        ))}\n+                      </tbody>\n+                    </table>\n+\n+                    {hiddenCount > 0 && (\n+                      <div className=\"px-3 py-2 bg-slate-50 border-t border-slate-200 text-xs text-slate-500 text-center\">\n+                        + {hiddenCount} more record{hiddenCount !== 1 ? \"s\" : \"\"} not\n+                        shown — all will be included in export\n+                      </div>\n+                    )}\n+                  </div>\n+                )}\n+              </>\n+            )}\n+          </section>\n+        </div>\n+\n+        {/* ── Footer: summary + action ────────────────────────────────────── */}\n+        <div className=\"px-6 py-4 border-t border-slate-200 bg-slate-50/80 shrink-0\">\n+          {/* Summary bar */}\n+          <div className=\"flex items-center justify-between mb-3 text-sm\">\n+            <div className=\"flex items-center gap-3\">\n+              <span className=\"font-semibold text-slate-800\">\n+                {filtered.length}{\" \"}\n+                <span className=\"font-normal text-slate-500\">\n+                  record{filtered.length !== 1 ? \"s\" : \"\"}\n+                </span>\n+              </span>\n+              {filtered.length > 0 && (\n+                <>\n+                  <span className=\"text-slate-300\">|</span>\n+                  <span className=\"font-semibold text-slate-800\">\n+                    {formatCurrency(total)}{\" \"}\n+                    <span className=\"font-normal text-slate-500\">total</span>\n+                  </span>\n+                </>\n+              )}\n+            </div>\n+            <span className=\"text-xs text-slate-400 capitalize\">\n+              {FORMAT_OPTIONS.find((f) => f.id === format)?.label} format\n+            </span>\n+          </div>\n+\n+          <div className=\"flex items-center gap-3\">\n+            <button onClick={onClose} className=\"btn-secondary flex-1 sm:flex-none\">\n+              Cancel\n+            </button>\n+            <button\n+              onClick={handleExport}\n+              disabled={filtered.length === 0 || exporting || done}\n+              className=\"btn-primary flex-1 relative\"\n+            >\n+              {done ? (\n+                <>\n+                  <CheckCircle2 className=\"w-4 h-4\" />\n+                  Exported!\n+                </>\n+              ) : exporting ? (\n+                <>\n+                  <Loader2 className=\"w-4 h-4 animate-spin\" />\n+                  Exporting…\n+                </>\n+              ) : (\n+                <>\n+                  <Download className=\"w-4 h-4\" />\n+                  Export {filtered.length > 0 ? `${filtered.length} ` : \"\"}\n+                  Record{filtered.length !== 1 ? \"s\" : \"\"}\n+                </>\n+              )}\n+            </button>\n+          </div>\n+        </div>\n+      </div>\n+    </div>\n+  );\n+}\n"
+    },
+    {
+      "path": "lib/exportUtils.ts",
+      "additions": 205,
+      "deletions": 0,
+      "affectedPages": [],
+      "diff": "diff --git a/lib/exportUtils.ts b/lib/exportUtils.ts\nnew file mode 100644\nindex 0000000..3c24355\n--- /dev/null\n+++ b/lib/exportUtils.ts\n@@ -0,0 +1,205 @@\n+import { Expense, Category } from \"./types\";\n+import { formatCurrency, formatDate, todayISO } from \"./utils\";\n+\n+// ─── Filter helpers ──────────────────────────────────────────────────────────\n+\n+export interface ExportFilters {\n+  startDate: string;\n+  endDate: string;\n+  categories: Category[];\n+}\n+\n+export function applyFilters(\n+  expenses: Expense[],\n+  filters: ExportFilters\n+): Expense[] {\n+  return expenses.filter((e) => {\n+    if (filters.startDate && e.date < filters.startDate) return false;\n+    if (filters.endDate && e.date > filters.endDate) return false;\n+    if (filters.categories.length > 0 && !filters.categories.includes(e.category))\n+      return false;\n+    return true;\n+  });\n+}\n+\n+export function totalAmount(expenses: Expense[]): number {\n+  return expenses.reduce((sum, e) => sum + e.amount, 0);\n+}\n+\n+// ─── CSV ─────────────────────────────────────────────────────────────────────\n+\n+function escapeCSVField(value: string): string {\n+  if (value.includes(\",\") || value.includes('\"') || value.includes(\"\\n\")) {\n+    return `\"${value.replace(/\"/g, '\"\"')}\"`;\n+  }\n+  return value;\n+}\n+\n+export function buildCSV(expenses: Expense[]): string {\n+  const headers = [\"Date\", \"Category\", \"Amount\", \"Description\"];\n+  const rows = expenses.map((e) => [\n+    e.date,\n+    e.category,\n+    e.amount.toFixed(2),\n+    escapeCSVField(e.description),\n+  ]);\n+  return [headers.join(\",\"), ...rows.map((r) => r.join(\",\"))].join(\"\\n\");\n+}\n+\n+// ─── JSON ─────────────────────────────────────────────────────────────────────\n+\n+export function buildJSON(expenses: Expense[]): string {\n+  const payload = {\n+    exportedAt: new Date().toISOString(),\n+    totalRecords: expenses.length,\n+    totalAmount: totalAmount(expenses),\n+    expenses: expenses.map((e) => ({\n+      id: e.id,\n+      date: e.date,\n+      category: e.category,\n+      amount: e.amount,\n+      description: e.description,\n+    })),\n+  };\n+  return JSON.stringify(payload, null, 2);\n+}\n+\n+// ─── PDF (print-to-PDF via a styled HTML window) ─────────────────────────────\n+\n+export function buildPDFHTML(expenses: Expense[], filename: string): string {\n+  const rows = expenses\n+    .map(\n+      (e) => `\n+      <tr>\n+        <td>${formatDate(e.date)}</td>\n+        <td><span class=\"badge badge-${e.category.toLowerCase()}\">${e.category}</span></td>\n+        <td class=\"amount\">${formatCurrency(e.amount)}</td>\n+        <td>${e.description}</td>\n+      </tr>`\n+    )\n+    .join(\"\");\n+\n+  const total = totalAmount(expenses);\n+\n+  return `<!DOCTYPE html>\n+<html lang=\"en\">\n+<head>\n+  <meta charset=\"UTF-8\" />\n+  <title>${filename}</title>\n+  <style>\n+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }\n+    body { font-family: -apple-system, BlinkMacSystemFont, \"Inter\", sans-serif;\n+           font-size: 13px; color: #0f172a; padding: 32px 40px; }\n+    header { display: flex; justify-content: space-between; align-items: flex-end;\n+             margin-bottom: 28px; border-bottom: 2px solid #e2e8f0; padding-bottom: 16px; }\n+    header h1 { font-size: 22px; font-weight: 700; color: #0f172a; }\n+    header .meta { text-align: right; color: #64748b; font-size: 12px; line-height: 1.7; }\n+    table { width: 100%; border-collapse: collapse; margin-bottom: 24px; }\n+    thead tr { background: #f8fafc; }\n+    th { padding: 10px 12px; text-align: left; font-size: 11px; font-weight: 600;\n+         text-transform: uppercase; letter-spacing: 0.05em; color: #64748b;\n+         border-bottom: 1px solid #e2e8f0; }\n+    td { padding: 10px 12px; border-bottom: 1px solid #f1f5f9; vertical-align: middle; }\n+    tr:last-child td { border-bottom: none; }\n+    .amount { font-variant-numeric: tabular-nums; text-align: right; font-weight: 500; }\n+    th:nth-child(3) { text-align: right; }\n+    .badge { display: inline-block; padding: 2px 8px; border-radius: 9999px;\n+             font-size: 11px; font-weight: 500; }\n+    .badge-food        { background:#fff7ed; color:#c2410c; }\n+    .badge-transportation { background:#eff6ff; color:#1d4ed8; }\n+    .badge-entertainment  { background:#faf5ff; color:#7e22ce; }\n+    .badge-shopping    { background:#fdf2f8; color:#be185d; }\n+    .badge-bills       { background:#fef2f2; color:#b91c1c; }\n+    .badge-other       { background:#f8fafc; color:#475569; }\n+    tfoot td { padding: 12px; border-top: 2px solid #e2e8f0; }\n+    .total-label { font-weight: 600; color: #475569; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }\n+    .total-amount { font-size: 16px; font-weight: 700; text-align: right; }\n+    footer { color: #94a3b8; font-size: 11px; text-align: center; margin-top: 32px; }\n+    @media print {\n+      body { padding: 0; }\n+      @page { margin: 20mm 25mm; }\n+    }\n+  </style>\n+</head>\n+<body>\n+  <header>\n+    <div>\n+      <h1>Expense Report</h1>\n+      <p style=\"color:#64748b;font-size:13px;margin-top:4px\">${expenses.length} record${expenses.length !== 1 ? \"s\" : \"\"}</p>\n+    </div>\n+    <div class=\"meta\">\n+      <div>Exported ${new Date().toLocaleDateString(\"en-US\", { month: \"long\", day: \"numeric\", year: \"numeric\" })}</div>\n+      <div style=\"font-size:14px;font-weight:600;color:#0f172a;margin-top:2px\">Total: ${formatCurrency(total)}</div>\n+    </div>\n+  </header>\n+\n+  <table>\n+    <thead>\n+      <tr>\n+        <th>Date</th>\n+        <th>Category</th>\n+        <th>Amount</th>\n+        <th>Description</th>\n+      </tr>\n+    </thead>\n+    <tbody>${rows}</tbody>\n+    <tfoot>\n+      <tr>\n+        <td colspan=\"2\" class=\"total-label\">Total (${expenses.length} records)</td>\n+        <td class=\"total-amount\">${formatCurrency(total)}</td>\n+        <td></td>\n+      </tr>\n+    </tfoot>\n+  </table>\n+\n+  <footer>Generated by Expense Tracker AI</footer>\n+\n+  <script>window.onload = () => { window.print(); }</script>\n+</body>\n+</html>`;\n+}\n+\n+// ─── Download helpers ─────────────────────────────────────────────────────────\n+\n+function downloadBlob(content: string, mime: string, filename: string) {\n+  const blob = new Blob([content], { type: mime });\n+  const url = URL.createObjectURL(blob);\n+  const a = document.createElement(\"a\");\n+  a.href = url;\n+  a.download = filename;\n+  document.body.appendChild(a);\n+  a.click();\n+  document.body.removeChild(a);\n+  URL.revokeObjectURL(url);\n+}\n+\n+export type ExportFormat = \"csv\" | \"json\" | \"pdf\";\n+\n+export async function runExport(\n+  expenses: Expense[],\n+  format: ExportFormat,\n+  filename: string\n+): Promise<void> {\n+  // Simulate a brief async step so the loading state is visible\n+  await new Promise((r) => setTimeout(r, 600));\n+\n+  const base = filename.trim() || `expenses-${todayISO()}`;\n+\n+  switch (format) {\n+    case \"csv\":\n+      downloadBlob(buildCSV(expenses), \"text/csv;charset=utf-8;\", `${base}.csv`);\n+      break;\n+    case \"json\":\n+      downloadBlob(buildJSON(expenses), \"application/json\", `${base}.json`);\n+      break;\n+    case \"pdf\": {\n+      const html = buildPDFHTML(expenses, base);\n+      const win = window.open(\"\", \"_blank\");\n+      if (win) {\n+        win.document.write(html);\n+        win.document.close();\n+      }\n+      break;\n+    }\n+  }\n+}\n"
+    }
+  ],
+  "regressionCount": 0,
+  "improvementCount": 0,
+  "hasBlockingRegression": false,
+  "ai": null
+}
